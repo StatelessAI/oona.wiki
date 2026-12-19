@@ -38,4 +38,4 @@
 - 删除账号需在应用内申请。无法登录或找不到回执时，请[联系隐私支持](https://oona.statelessai.uk/contact/#privacy)。在官网填写草稿后，还需在邮件应用中核对并发送。咨询邮件不会提交删除申请。
 - 请勿向他人提供密码、验证码或回执查询码。GitHub 和 Discord 上请使用虚构示例，隐去家庭资料、健康记录和宝宝照片。
 
-[返回 Wiki](https://github.com/StatelessAI/oona/wiki) · [报告故障](https://github.com/StatelessAI/oona/issues/new?template=bug.yml) · [建议新功能](https://github.com/StatelessAI/oona/issues/new?template=feature.yml)
+[返回 Wiki](https://github.com/StatelessAI/oona/wiki/Home-zh-CN) · [报告故障](https://github.com/StatelessAI/oona/issues/new?template=bug-zh-CN.yml) · [建议新功能](https://github.com/StatelessAI/oona/issues/new?template=feature-zh-CN.yml)
