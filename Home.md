@@ -1,6 +1,8 @@
-# Oona Help Center
-
 **English** · [简体中文](https://github.com/StatelessAI/oona/wiki/Home-zh-CN)
+
+[![Oona](https://raw.githubusercontent.com/StatelessAI/oona/main/.github/assets/oona-en.png)](https://oona.statelessai.uk/en/)
+
+[**Website**](https://oona.statelessai.uk/en/) · [**Join Discord**](https://discord.com/invite/P4STtxTX8A) · [**User guide**](https://github.com/StatelessAI/oona/wiki/Guide-en)
 
 ## Everyday care
 

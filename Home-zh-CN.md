@@ -1,6 +1,8 @@
-# Oona 帮助中心
-
 [English](https://github.com/StatelessAI/oona/wiki) · **简体中文**
+
+[![Oona](https://raw.githubusercontent.com/StatelessAI/oona/main/.github/assets/oona-zh-CN.png)](https://oona.statelessai.uk/)
+
+[**官网**](https://oona.statelessai.uk/) · [**加入 Discord**](https://discord.com/invite/P4STtxTX8A) · [**使用指南**](https://github.com/StatelessAI/oona/wiki/Guide-zh-CN)
 
 ## 日常照护
 
@@ -10,7 +12,7 @@
 
 ## 寻求帮助
 
-在 [Discord 社区](https://discord.com/invite/P4STtxTX8A)与其他照护者交流，或[通过邮件联系支持](https://oona.statelessai.uk/contact/)。账号相关问题请走[隐私咨询](https://oona.statelessai.uk/contact/#privacy)。
+在 [Discord 社区](https://discord.com/invite/P4STtxTX8A) 与其他照护者交流，或[通过邮件联系支持](https://oona.statelessai.uk/contact/)。账号相关问题请走[隐私咨询](https://oona.statelessai.uk/contact/#privacy)。
 
 ## 问题与建议
 
